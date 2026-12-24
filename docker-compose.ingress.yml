@@ -1,0 +1,12 @@
+services:
+  gateway:
+    ports: !reset []
+    networks:
+      ingress:
+        aliases:
+          - ${HUNT_WEB_INGRESS_ALIAS:-how-to-hunt-web-gateway}
+
+networks:
+  ingress:
+    external: true
+    name: ${INGRESS_NETWORK:-homelab-ingress}
