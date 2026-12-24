@@ -13,6 +13,8 @@ const shots = [
   ['field4', 'The great migration', 'A herd of antelope surrounding a hunter during the migration'],
   ['region9', 'Rift Hydra', 'Three heads of the Rift Hydra charging at the player'],
   ['bigwheels', 'Monster truck', 'A hunter at the wheel of a red monster truck'],
+  ['camp', 'Sunwell market', 'Trading post and jeep bay viewed from the starting courtyard'],
+  ['lucky-hare', 'The Lucky Hare', 'The jeep parked on the gold circle outside the casino and arcade'],
   ['field3', 'Close encounter', 'A flying saucer beaming a hunter up over the savanna'],
   ['filmnight', 'After dark', 'A full moon rising over the palms during a meteor shower'],
 ]
@@ -129,7 +131,7 @@ function Game() {
       <section id="guide" className="guide">
         <div className="bound">
           <div>
-            <p className="kicker">Field guide &nbsp; / &nbsp; 01</p>
+            <p className="kicker">Field guide &nbsp; / &nbsp; Solo &amp; LAN co-op</p>
             <h2>Your first hunt</h2>
             <p>Go solo or bring up to seven friends over LAN. You start with your fists, an empty wallet and a jeep. Who gets the keys?</p>
             <ol>

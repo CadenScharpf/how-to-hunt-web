@@ -9,6 +9,10 @@ grep -Eq '"status"[[:space:]]*:[[:space:]]*"ok"' <<<"$health"
 html=$("${get[@]}" "$base/")
 grep -Fq 'aria-label="How to Hunt"' <<<"$html"
 grep -Fq 'Download for Windows' <<<"$html"
+for shot in camp lucky-hare; do
+  mime=$("${get[@]}" --head --output /dev/null --write-out '%{content_type}' "$base/gallery/$shot.png")
+  [[ $mime == image/png* ]]
+done
 bundle=$(grep -Eo '/assets/[a-zA-Z0-9_./-]+\.js' <<<"$html" | sed -n '1p')
 mime=$("${get[@]}" --output /dev/null --write-out '%{content_type}' "$base$bundle")
 [[ $mime == *javascript* ]]
